@@ -10,6 +10,17 @@ UNIT = {"km/jam": "kilometer per jam", "°C": "derajat Celsius", "km": "kilomete
 SINGKATAN = {"dll": "dan lain-lain", "dsb": "dan sebagainya", "dst": "dan seterusnya",
              "yg": "yang", "dgn": "dengan", "tdk": "tidak", "sbg": "sebagai",
              "Prof.": "Profesor", "Jl.": "Jalan", "No.": "nomor", "Bpk.": "Bapak"}
+# Nama huruf dengan aksen paling sering terdengar benar di Supertonic (tiket 017, eval/singkatan.py)
+HURUF = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+                 "a bé cé dé é ef gé ha i jé ka el em én o pé ki er es té u fé wé eks yé zet".split()))
+# Singkatan tanpa vokal selalu dieja. Yang bervokal bisa dibaca sebagai kata (KUR, SIM, HAM)
+# atau huruf besar untuk penekanan (TIDAK), jadi hanya yang terdaftar di sini yang dieja.
+DIEJA = set("APBD APBN ASN ATM BCA BI BNI BRI BUMD BUMN DIY DKI HUT IGD IKN IMB IPA IPB IPS ITB KAI KUA KUHP "
+            "MUI NIB NU OJK OTT PMI PNI RSUD RUU SMA SMU SPBU TNI UAS UGD UGM UI UMKM UMP UMR UTBK UTS UU UUD "
+            "WIB WIT".split())
+KHUSUS = {"AC": "a sé", "WC": "wé sé", "CV": "sé fé", "TV": "tivi", "KG": "kilogram", "KM": "kilometer",
+          "CM": "sentimeter"}
+BUKAN = {"DR", "HM", "HMM", "PST", "PSST", "SST", "SSST", "BRR", "GRR", "WKWK"}  # gelar dan seruan
 NUM = r"\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?"
 
 
@@ -79,6 +90,18 @@ RULES = [
 ]
 
 
+def _acronym(m: re.Match) -> str:
+    word, suffix = m[1].upper(), f" {m[2]}" if m[2] else ""
+    if word in KHUSUS:
+        return KHUSUS[word] + suffix
+    if word.lower() in SINGKATAN:
+        return SINGKATAN[word.lower()] + suffix
+    roman = set(word) <= set("XV")
+    if word in DIEJA or not (set(word) & set("AIUEO") or roman or word in BUKAN):
+        return " ".join(HURUF[c] for c in word) + suffix
+    return m[0]
+
+
 def _words(text: str, table: dict, flags: int = 0) -> str:
     if not table:
         return text
@@ -95,4 +118,6 @@ def normalize(text: str, say_as: dict[str, str] | None = None) -> str:
     text = _words(text, SINGKATAN)
     for pattern, replace in RULES:
         text = re.sub(pattern, replace, text)
-    return text
+    # ejaan dari say_as tidak disentuh lagi
+    kept = set(re.findall(r"\w+", " ".join((say_as or {}).values())))
+    return re.sub(r"\b([A-Z]{2,5}|PP[hn])(nya|ku|mu)?\b", lambda m: m[0] if m[0] in kept else _acronym(m), text)

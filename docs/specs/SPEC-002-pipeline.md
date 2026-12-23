@@ -1,6 +1,6 @@
 # SPEC-002: Pipeline suara
 
-1. **Normalisasi**: angka, uang, tanggal, jam, singkatan, satuan. `Rp5.000` -> `lima ribu rupiah`. `say_as` menang atas aturan otomatis.
+1. **Normalisasi**: angka, uang, tanggal, jam, singkatan, satuan. `Rp5.000` -> `lima ribu rupiah`. Singkatan dieja per huruf (`NPWP` -> `én pé wé pé`) bila tanpa vokal atau terdaftar; `KUR` dan `SIM` tetap dibaca sebagai kata. `say_as` menang atas aturan otomatis.
 2. **Sintesis**: satu versi per baris; bila juri menolak, ulang dengan tempo berbeda, paling banyak N (ADR-003). Model ada di balik satu interface agar bisa diganti.
 3. **Juri** (M2; semua potongan didengarkan sekaligus dalam jendela 28 detik):
    - Salah ucap: speech-to-text kecil, dibandingkan dengan teks ternormalisasi (CER).

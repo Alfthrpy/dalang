@@ -19,3 +19,4 @@ Kerjakan dari atas. Status: `todo`, `doing`, `blocked`, `done`. Status di tabel 
 | 014 | [Gaya suara sebagai tombol emosi](014-gaya-suara-emosi.md) | M3 | doing |
 | 015 | [Uji dampak pendekatan](015-uji-dampak.md) | M4 | done |
 | 016 | [Penekanan yang terdengar](016-penekanan-terdengar.md) | M3 | todo |
+| 017 | [Ejaan singkatan otomatis](017-ejaan-singkatan.md) | M3 | done |

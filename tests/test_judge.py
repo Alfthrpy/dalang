@@ -1,6 +1,7 @@
 import numpy as np
 import pytest
 
+from dalang.normalize import normalize
 from dalang.judge import cer, defects
 
 SR = 1000
@@ -68,3 +69,10 @@ def test_second_listener_overrules_false_alarm(tmp_path, second, flagged):
         return [[(heard, 0, 1)] for _ in clips]
     judge.transcribe_all = transcribe_all
     assert bool(judge.check(tone(1), SR, ["jawab Kakek."])[0]) is flagged
+
+
+def test_acronym_spelling_is_not_an_error():
+    said = normalize("Bikin NPWP dulu.")
+    for heard in ("Bikin NPWP dulu", "bikin npwp dulu", "Bikin en pewepe dulu"):
+        assert cer(said, heard) == 0
+    assert cer(said, "Bikin NPBP dulu") > 0

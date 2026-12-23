@@ -1,6 +1,7 @@
 """Juri: menyaring versi yang salah ucap atau cacat. Tidak mengukur naturalness."""
 import os
 import re
+import unicodedata
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -10,8 +11,12 @@ from .normalize import normalize
 
 
 def canonical(text: str) -> str:
-    """Hanya huruf dan angka, dengan angka dieja, agar ejaan yang berbeda tidak dihitung salah."""
-    return re.sub(r"[^0-9a-z]", "", normalize(re.sub(r"<\w+>", "", text)).lower())
+    """Hanya huruf dan angka, dengan angka dan singkatan dieja, agar ejaan yang berbeda tidak dihitung salah."""
+    text = re.sub(r"<\w+>", "", text)
+    # Whisper kadang menulis singkatan dengan huruf kecil ("npwp")
+    text = re.sub(r"\b[b-df-hj-np-tv-z]{2,5}\b", lambda m: m[0].upper(), text, flags=re.I)
+    plain = unicodedata.normalize("NFKD", normalize(text).lower())  # é -> e
+    return re.sub(r"[^0-9a-z]", "", plain)
 
 
 def cer(reference: str, heard: str) -> float:

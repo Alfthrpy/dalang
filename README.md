@@ -40,7 +40,7 @@ Hasilnya satu file WAV dan laporan per baris, jadi LLM tahu baris mana yang perl
 - **Arahan per baris.** Emosi, penekanan kata, tempo, jeda, dan ejaan ucap. Semuanya opsional kecuali teks.
 - **Juri salah ucap.** Whisper mendengarkan hasilnya, mengulang baris yang mencurigakan, lalu menandainya bila tetap ragu.
 - **Revisi satu baris.** Ganti satu dialog tanpa membuat ulang seluruh cerita.
-- **Paham tulisan Indonesia.** `Rp185.000`, `pukul 06.45`, dan `dll` dieja dengan benar.
+- **Paham tulisan Indonesia.** `Rp185.000`, `pukul 06.45`, `dll`, dan singkatan seperti `NPWP` dieja otomatis.
 - **Bertanya dulu.** Untuk naskah berperan, agen diminta menanyakan kebutuhanmu sebelum membuat audio.
 - **Lokal.** Setelah model diunduh, naskah diproses di komputermu. Server ini tidak memanggil LLM mana pun.
 

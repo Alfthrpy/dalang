@@ -34,6 +34,16 @@ def test_spell(n, want):
     ("Apel, jeruk, dll.", "Apel, jeruk, dan lain-lain."),
     ("Orang yg baik dgn Prof. Budi di Jl. Mawar No. 5",
      "Orang yang baik dengan Profesor Budi di Jalan Mawar nomor lima"),
+    ("Bikin NPWP dan NIB.", "Bikin én pé wé pé dan én i bé."),
+    ("KTP-nya mana? KTPnya!", "ka té pé-nya mana? ka té pé nya!"),
+    ("Lapor PPh di PT itu", "Lapor pé pé ha di pé té itu"),
+    ("Beli AC dan TV", "Beli a sé dan tivi"),
+    ("Urus KUR, SIM, dan HAM", "Urus KUR, SIM, dan HAM"),
+    ("TIDAK! LARI!", "TIDAK! LARI!"),
+    ("Abad XX dan bab III", "Abad XX dan bab III"),
+    ("HMM, DR. Budi", "HMM, DR. Budi"),
+    ("Orang YG baik", "Orang yang baik"),
+    ("Beratnya 5 KG", "Beratnya lima kilogram"),
     ("Anak-anak lari.", "Anak-anak lari."),
     ("<laugh> Lucu sekali.", "<laugh> Lucu sekali."),
 ])
@@ -48,3 +58,8 @@ def test_say_as_wins_over_rules():
 
 def test_say_as_only_whole_words():
     assert normalize("Apik API", {"api": "a pe i"}) == "Apik a pe i"
+
+
+def test_say_as_wins_over_acronyms():
+    assert normalize("Urus NIB dan KTP", {"NIB": "NIB"}) == "Urus NIB dan ka té pé"
+    assert normalize("Urus KUR", {"KUR": "ka u er"}) == "Urus ka u er"
