@@ -1,0 +1,461 @@
+{
+ "ukur": {
+  "cerita00_A": {
+   "cer": 0.0,
+   "terdengar": "Hujan turun sejak sore. Kak, lampunya mati lagi, bisik dini. Tenang, Kakak ada disini.",
+   "detik": 6.655827664399093,
+   "sebaran_nada": 3.4280897722314223
+  },
+  "cerita00_B": {
+   "cer": 0.0,
+   "terdengar": "hujan turun sejak sore. Kak Lam punya mati lagi? Bisik dini. Tenang, Kakak ada di sini.",
+   "detik": 5.739546485260771,
+   "sebaran_nada": 6.414657120242395
+  },
+  "cerita00_C": {
+   "cer": 0.0,
+   "terdengar": "hujan turun sejak sore. Kak, lampunya mati lagi. Bisik dini. Tenang, Kakak ada di sini.",
+   "detik": 6.206077097505669,
+   "sebaran_nada": 6.641916135375589
+  },
+  "cerita04_A": {
+   "cer": 0.0,
+   "terdengar": "Air sungai naik dengan cepat. Cepat naik ke atap. Sekarang mereka berlari tanpa menoleh.",
+   "detik": 7.4178231292517,
+   "sebaran_nada": 3.538992365426133
+  },
+  "cerita04_B": {
+   "cer": 0.0,
+   "terdengar": "Air sungai naik dengan cepat. Cepat naik ke atap. Sekarang. Mereka berlari tanpa menoleh.",
+   "detik": 6.051609977324263,
+   "sebaran_nada": 5.278141626889929
+  },
+  "cerita04_C": {
+   "cer": 0.0,
+   "terdengar": "air sungai naik dengan cepat. Cepat naik ke atap. Sekarang! Mereka berlari tanpa menoleh.",
+   "detik": 5.844467120181406,
+   "sebaran_nada": 6.005769359366795
+  },
+  "cerita08_A": {
+   "cer": 0.0,
+   "terdengar": "Kereta terakhir mulai bergerak. Jangan lupa menulis surat, ucapnya. Peluit Panjang menelan suaranya.",
+   "detik": 6.628367346938775,
+   "sebaran_nada": 3.610175072439967
+  },
+  "cerita08_B": {
+   "cer": 0.0,
+   "terdengar": "Kereta terakhir mulai bergerak. Jangan lupa menulis surat. Ucapnya. Peluit Panjang Menelan Suaranya.",
+   "detik": 6.407551020408163,
+   "sebaran_nada": 3.0684094414210428
+  },
+  "cerita08_C": {
+   "cer": 0.0,
+   "terdengar": "Kereta terakhir mulai bergerak. Jangan lupa menulis surat. Ucapnya. Peluit Panjang Menelan Suaranya.",
+   "detik": 6.677619047619047,
+   "sebaran_nada": 3.053194924831068
+  },
+  "cerita12_A": {
+   "cer": 0.01282051282051282,
+   "terdengar": "Gelas itu pecah di lantai. Sudah berapa kali ibu bilang, jangan berlari. Maaf, bu jawab Arif liri.",
+   "detik": 7.4564172335600905,
+   "sebaran_nada": 3.699594839359337
+  },
+  "cerita12_B": {
+   "cer": 0.038461538461538464,
+   "terdengar": "Gelas itu pecah di lantai. Sudah berapa kali ibu bilang, jangan berlari. Maaf. Jawab Arif Liri.",
+   "detik": 7.099909297052154,
+   "sebaran_nada": 4.228144777188757
+  },
+  "cerita12_C": {
+   "cer": 0.038461538461538464,
+   "terdengar": "Gelas itu pecah di lantai. Sudah berapa kali ibu bilang, jangan berlari. Maaf. Jawab Arif Liri.",
+   "detik": 7.075963718820861,
+   "sebaran_nada": 4.3955736413718665
+  },
+  "cerita16_A": {
+   "cer": 0.0,
+   "terdengar": "kotak musik itu masih berbunyi. Ini satu -satunya peninggalan ibu, katanya, ia menutupnya dengan hati -hati.",
+   "detik": 6.9845804988662135,
+   "sebaran_nada": 3.790131336446325
+  },
+  "cerita16_B": {
+   "cer": 0.011494252873563218,
+   "terdengar": "Kota musik itu masih berbunyi. Ini satu -satunya peninggalan ibu? Katanya, ia menutupnya dengan hati -hati.",
+   "detik": 6.663401360544218,
+   "sebaran_nada": 4.065043730627954
+  },
+  "cerita16_C": {
+   "cer": 0.0,
+   "terdengar": "kotak musik itu masih berbunyi. Ini satu -satunya peninggalan ibu? Katanya, ia menutupnya dengan hati -hati.",
+   "detik": 7.162585034013605,
+   "sebaran_nada": 3.2695729243437026
+  },
+  "tekan00_A": {
+   "tebak": 0,
+   "sasaran": 0
+  },
+  "tekan00_C": {
+   "tebak": 0,
+   "sasaran": 0
+  },
+  "tekan04_A": {
+   "tebak": 1,
+   "sasaran": 1
+  },
+  "tekan04_C": {
+   "tebak": 1,
+   "sasaran": 1
+  },
+  "tekan08_A": {
+   "tebak": 0,
+   "sasaran": 2
+  },
+  "tekan08_C": {
+   "tebak": 0,
+   "sasaran": 2
+  },
+  "cerita01_A": {
+   "cer": 0.0,
+   "terdengar": "Pintu gudang itu terbuka lebar. Siapa yang mengambil kuncinya? Tidak ada yang berani menjawab.",
+   "detik": 6.036621315192744,
+   "sebaran_nada": 4.9878168248440025
+  },
+  "cerita01_B": {
+   "cer": 0.0,
+   "terdengar": "Pintu gudang itu terbuka lebar. Siapa yang mengambil kuncinya? Tidak ada yang berani menjawab.",
+   "detik": 5.621224489795918,
+   "sebaran_nada": 6.209387212879647
+  },
+  "cerita01_C": {
+   "cer": 0.0,
+   "terdengar": "Pintu gudang itu terbuka lebar. Siapa yang mengambil kuncinya? Tidak ada yang berani menjawab.",
+   "detik": 5.658911564625851,
+   "sebaran_nada": 5.425874184822539
+  },
+  "cerita05_A": {
+   "cer": 0.013333333333333334,
+   "terdengar": "penjual tua itu tersenyum. Ambil saja. Nah, tidak usah bayar. Sungguh, terima kasih banyak Pak.",
+   "detik": 7.866961451247166,
+   "sebaran_nada": 4.750674603634531
+  },
+  "cerita05_B": {
+   "cer": 0.02666666666666667,
+   "terdengar": "Penjual tuah itu tersenyum. Ambil saja na, tidak usah bayar. Sungguh, terima kasih banyak Pak.",
+   "detik": 6.398412698412699,
+   "sebaran_nada": 8.596078669963779
+  },
+  "cerita05_C": {
+   "cer": 0.02666666666666667,
+   "terdengar": "penjual tuah itu tersenyum. Ambil saja, na, tidak usah bayar. Sungguh, terima kasih banyak, Pak.",
+   "detik": 6.455600907029479,
+   "sebaran_nada": 8.280102721105113
+  },
+  "cerita09_A": {
+   "cer": 0.0,
+   "terdengar": "anak kucing itu keluar dari balik kardus. Lihat, dia masih hidup, pelan -pelan nanti dia kaget.",
+   "detik": 7.552925170068027,
+   "sebaran_nada": 3.6676786793314577
+  },
+  "cerita09_B": {
+   "cer": 0.0,
+   "terdengar": "anak kucing itu keluar dari balik kardus. Lihat dia masih hidup? Pelan -pelan nanti dia kaget.",
+   "detik": 5.62469387755102,
+   "sebaran_nada": 6.676565765478606
+  },
+  "cerita09_C": {
+   "cer": 0.0,
+   "terdengar": "anak kucing itu keluar dari balik kardus. Lihat dia masih hidup? Pelan -pelan, nanti dia kaget.",
+   "detik": 5.808866213151927,
+   "sebaran_nada": 6.846220352415997
+  },
+  "cerita13_A": {
+   "cer": 0.0,
+   "terdengar": "PETA itu ternyata terbalik. Jadi selama ini kita berjalan ke selatan. Aku sudah bilang dari tadi.",
+   "detik": 7.44750566893424,
+   "sebaran_nada": 4.1093609810854765
+  },
+  "cerita13_B": {
+   "cer": 0.0,
+   "terdengar": "PETA itu ternyata terbalik. Jadi selama ini kita berjalan keselatan. Aku sudah bilang dari tadi.",
+   "detik": 6.075487528344671,
+   "sebaran_nada": 7.088451865797216
+  },
+  "cerita13_C": {
+   "cer": 0.0,
+   "terdengar": "Peta itu ternyata terbalik. Jadi selama ini kita berjalan keselatan. Aku sudah bilang dari tadi.",
+   "detik": 6.072358276643991,
+   "sebaran_nada": 6.889349418462246
+  },
+  "cerita17_A": {
+   "cer": 0.0,
+   "terdengar": "Peluit akhir dibunyikan. Kita juara. Kita benar -benar juara. Seluruh kampung turun kejalan.",
+   "detik": 7.624263038548753,
+   "sebaran_nada": 5.209279222369981
+  },
+  "cerita17_B": {
+   "cer": 0.0,
+   "terdengar": "Peluit akhir dibunyikan. Kita juara. Kita benar -benar juara. Seluruh kampung turun kejalan.",
+   "detik": 6.969229024943311,
+   "sebaran_nada": 5.438034304502117
+  },
+  "cerita17_C": {
+   "cer": 0.0,
+   "terdengar": "Peluit akhir dibunyikan. Kita juara. Kita benar -benar juara. Seluruh kampung turun kejalan.",
+   "detik": 6.558503401360544,
+   "sebaran_nada": 5.164027694845775
+  },
+  "tekan01_A": {
+   "tebak": 0,
+   "sasaran": 3
+  },
+  "tekan01_C": {
+   "tebak": 3,
+   "sasaran": 3
+  },
+  "tekan05_A": {
+   "tebak": 0,
+   "sasaran": 1
+  },
+  "tekan05_C": {
+   "tebak": 1,
+   "sasaran": 1
+  },
+  "tekan09_A": {
+   "tebak": 1,
+   "sasaran": 0
+  },
+  "tekan09_C": {
+   "tebak": 0,
+   "sasaran": 0
+  },
+  "cerita02_A": {
+   "cer": 0.0,
+   "terdengar": "Amplop itu akhirnya dibuka. Aku lulus. Bu, aku lulus. Ibunya langsung memeluknya erat.",
+   "detik": 7.5987074829931975,
+   "sebaran_nada": 5.381815959341426
+  },
+  "cerita02_B": {
+   "cer": 0.0,
+   "terdengar": "Amplop itu akhirnya dibuka. Aku lulus. Bu, aku lulus. Ibunya langsung memeluknya erat.",
+   "detik": 5.9577097505668934,
+   "sebaran_nada": 5.542696758047417
+  },
+  "cerita02_C": {
+   "cer": 0.0,
+   "terdengar": "Amplop itu akhirnya dibuka. Aku lulus. Bu aku lulus. Ibunya langsung memeluknya erat.",
+   "detik": 5.798707482993198,
+   "sebaran_nada": 3.1804270224547215
+  },
+  "cerita06_A": {
+   "cer": 0.0,
+   "terdengar": "Langkah kaki terdengar dari lantai atas. Bukannya rumah ini kosong, langkah itu tiba -tiba berhenti.",
+   "detik": 6.678956916099773,
+   "sebaran_nada": 4.04956039291689
+  },
+  "cerita06_B": {
+   "cer": 0.0,
+   "terdengar": "Langkah kaki terdengar dari lantai atas. Bukannya rumah ini kosong. Langkah itu tiba -tiba berhenti.",
+   "detik": 5.9275283446712015,
+   "sebaran_nada": 3.851966835144371
+  },
+  "cerita06_C": {
+   "cer": 0.0,
+   "terdengar": "Langkah kaki terdengar dari lantai atas. Bukannya rumah ini kosong? Langkah itu tiba -tiba berhenti.",
+   "detik": 6.379546485260771,
+   "sebaran_nada": 5.730642174618084
+  },
+  "cerita10_A": {
+   "cer": 0.0,
+   "terdengar": "Asap mulai masuk dari celah pintu. Bangun, dapurnya terbakar, ayah meloncat dari tempat tidur.",
+   "detik": 8.103265306122449,
+   "sebaran_nada": 4.615808026676441
+  },
+  "cerita10_B": {
+   "cer": 0.0,
+   "terdengar": "Asap mulai masuk dari celah pintu. Bangun, dapurnya terbakar. Ayah meloncat dari tempat tidur.",
+   "detik": 6.12687074829932,
+   "sebaran_nada": 4.265249826623361
+  },
+  "cerita10_C": {
+   "cer": 0.0,
+   "terdengar": "Asap mulai masuk dari celah pintu. Bangun, dapurnya terbakar. Ayah meloncat dari tempat tidur.",
+   "detik": 5.935963718820862,
+   "sebaran_nada": 4.673964104032651
+  },
+  "cerita14_A": {
+   "cer": 0.0,
+   "terdengar": "Dokter keluar dari ruang operasi. Bagaimana keadaan adik saya, Dok? Dia selamat.",
+   "detik": 5.636394557823129,
+   "sebaran_nada": 4.245774227546653
+  },
+  "cerita14_B": {
+   "cer": 0.015384615384615385,
+   "terdengar": "Dokter keluar dari ruang operasi. Bagaimana keadaan adik saya, Doc? Dia selamat.",
+   "detik": 5.047369614512472,
+   "sebaran_nada": 6.448117906839297
+  },
+  "cerita14_C": {
+   "cer": 0.046153846153846156,
+   "terdengar": "Dokter keluar dari ruang operasi. Bagaimana kadaan adik saya, Doc? Dia selama.",
+   "detik": 5.68609977324263,
+   "sebaran_nada": 7.8742880475403085
+  },
+  "cerita18_A": {
+   "cer": 0.0,
+   "terdengar": "Telepon berdering tepat tengah malam. Jangan buka pintunya, kata suara itu. Ini siapa?",
+   "detik": 6.360045351473923,
+   "sebaran_nada": 5.425113050664304
+  },
+  "cerita18_B": {
+   "cer": 0.02857142857142857,
+   "terdengar": "Telefon berdering tepat tengah malam. Jangan buka pintunya. Katas suara itu. Ini siapa?",
+   "detik": 5.715646258503401,
+   "sebaran_nada": 6.641184236306663
+  },
+  "cerita18_C": {
+   "cer": 0.02857142857142857,
+   "terdengar": "Telefon berdering tepat tengah malam. Jangan buka pintunya. Katas suara itu. Ini siapa?",
+   "detik": 5.872675736961451,
+   "sebaran_nada": 6.698077858566031
+  },
+  "tekan02_A": {
+   "tebak": 0,
+   "sasaran": 3
+  },
+  "tekan02_C": {
+   "tebak": 0,
+   "sasaran": 3
+  },
+  "tekan06_A": {
+   "tebak": 1,
+   "sasaran": 1
+  },
+  "tekan06_C": {
+   "tebak": 1,
+   "sasaran": 1
+  },
+  "tekan10_A": {
+   "tebak": 0,
+   "sasaran": 0
+  },
+  "tekan10_C": {
+   "tebak": 0,
+   "sasaran": 0
+  },
+  "cerita03_A": {
+   "cer": 0.0,
+   "terdengar": "Kursi di ujung meja itu kosong. Biasanya kakek duduk di sana, kata bimo pelan. Semua orang menunduk.",
+   "detik": 7.059410430839002,
+   "sebaran_nada": 4.260754213840566
+  },
+  "cerita03_B": {
+   "cer": 0.025,
+   "terdengar": "Kursi di ujung meja itu kosong. Biasanya kek duduk di sana. Kata bimo pelan. Semua orang menunduk.",
+   "detik": 6.431859410430839,
+   "sebaran_nada": 5.208519891533345
+  },
+  "cerita03_C": {
+   "cer": 0.0,
+   "terdengar": "Kursi di ujung meja itu kosong. Biasanya kakek duduk di sana. Kata bimo pelan. Semua orang menunduk.",
+   "detik": 6.99204081632653,
+   "sebaran_nada": 4.4709098531729685
+  },
+  "cerita07_A": {
+   "cer": 0.0,
+   "terdengar": "Rapat sudah berjalan dua jam. Bukan saya yang menandatangani surat itu. Lalu siapa? Tanya Buratna.",
+   "detik": 7.453242630385487,
+   "sebaran_nada": 4.727012407114058
+  },
+  "cerita07_B": {
+   "cer": 0.0,
+   "terdengar": "Rapat sudah berjalan dua jam. Bukan saya yang menandatangani surat itu. Lalu siapa? Tanya Buratna.",
+   "detik": 6.738571428571428,
+   "sebaran_nada": 4.586356222690545
+  },
+  "cerita07_C": {
+   "cer": 0.0,
+   "terdengar": "Rapat sudah berjalan dua jam. Bukan saya yang menandatangani surat itu. Lalu siapa? Tanya Buratna.",
+   "detik": 6.722879818594104,
+   "sebaran_nada": 5.150836792786485
+  },
+  "cerita11_A": {
+   "cer": 0.0,
+   "terdengar": "Malam itu bintang tampak sangat dekat. Dulu ayahmu juga suka duduk di sini, kata nenek. Rani diam mendengarkan.",
+   "detik": 7.551065759637188,
+   "sebaran_nada": 4.469762616278641
+  },
+  "cerita11_B": {
+   "cer": 0.011111111111111112,
+   "terdengar": "Malam itu bintang tampak sangat dekat. Dulu ayahmu juga suka duduk di sini. Kata nenek, rani dia mendengarkan.",
+   "detik": 7.072766439909297,
+   "sebaran_nada": 2.938138897729132
+  },
+  "cerita11_C": {
+   "cer": 0.011111111111111112,
+   "terdengar": "Malam itu bintang tampak sangat dekat. Dulu ayahmu juga suka duduk di sini. Kata nenek, rani dia mendengarkan.",
+   "detik": 7.95687074829932,
+   "sebaran_nada": 3.465799673479516
+  },
+  "cerita15_A": {
+   "cer": 0.011111111111111112,
+   "terdengar": "Prahu kecil itu oleng diterjang ombak. Pegang talinya, jangan dilepas. Langit di depan mereka semakin gelap.",
+   "detik": 7.679863945578231,
+   "sebaran_nada": 4.304626925610218
+  },
+  "cerita15_B": {
+   "cer": 0.011111111111111112,
+   "terdengar": "Prahu kecil itu oleng diterjang ombak. Pegang talinya, jangan dilepas. Langit di depan mereka semakin gelap.",
+   "detik": 6.468367346938775,
+   "sebaran_nada": 6.232387189885269
+  },
+  "cerita15_C": {
+   "cer": 0.011111111111111112,
+   "terdengar": "Prahu kecil itu oleng diterjang ombak. Pegang talinya, jangan dilepas. Langit di depan mereka semakin gelap.",
+   "detik": 6.310907029478458,
+   "sebaran_nada": 4.984111650935475
+  },
+  "cerita19_A": {
+   "cer": 0.015625,
+   "terdengar": "Warung itu hampir tutup, masih ada nasi mbak, tinggal satu porsi untuk masaja.",
+   "detik": 6.0947845804988665,
+   "sebaran_nada": 5.972662155657995
+  },
+  "cerita19_B": {
+   "cer": 0.0,
+   "terdengar": "Warung itu hampir tutup. Masih ada nasimbak. Tinggal satu porsi untuk mas saja.",
+   "detik": 5.022448979591837,
+   "sebaran_nada": 5.0370134626137055
+  },
+  "cerita19_C": {
+   "cer": 0.015625,
+   "terdengar": "Warung itu hampir tutup. Masih ada nasimbak? Tinggal satu porsi untuk masa aja.",
+   "detik": 5.172040816326531,
+   "sebaran_nada": 5.784771903886355
+  },
+  "tekan03_A": {
+   "tebak": 0,
+   "sasaran": 2
+  },
+  "tekan03_C": {
+   "tebak": 2,
+   "sasaran": 2
+  },
+  "tekan07_A": {
+   "tebak": 1,
+   "sasaran": 2
+  },
+  "tekan07_C": {
+   "tebak": 2,
+   "sasaran": 2
+  },
+  "tekan11_A": {
+   "tebak": 1,
+   "sasaran": 3
+  },
+  "tekan11_C": {
+   "tebak": 1,
+   "sasaran": 3
+  }
+ },
+ "catatan": {}
+}

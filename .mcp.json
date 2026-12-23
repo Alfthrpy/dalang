@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "dalang": { "command": "uv", "args": ["run", "--quiet", "dalang"] }
+  }
+}

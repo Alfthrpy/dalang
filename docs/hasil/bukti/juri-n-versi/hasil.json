@@ -1,0 +1,706 @@
+[
+{
+"i": 0,
+"text": "Pagi itu kabut masih menutupi seluruh desa.",
+"v": [
+{
+"cer": 0.027777777777777776,
+"problems": []
+},
+{
+"cer": 0.027777777777777776,
+"problems": []
+}
+]
+},
+{
+"i": 1,
+"text": "Ibu memanggil kami dari dapur.",
+"v": [
+{
+"cer": 0.08,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 2,
+"text": "Siapa yang meninggalkan pintu belakang terbuka?",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 3,
+"text": "Aku tidak tahu, Bu, sungguh.",
+"v": [
+{
+"cer": 0.047619047619047616,
+"problems": []
+},
+{
+"cer": 0.047619047619047616,
+"problems": []
+}
+]
+},
+{
+"i": 4,
+"text": "Kereta berangkat pukul 06.45 dari Stasiun Gambir.",
+"v": [
+{
+"cer": 0.32727272727272727,
+"problems": [
+"terdengar 'Kretab rangkat pukul enam 40-55 dari stasian gambir.'"
+]
+},
+{
+"cer": 0.32727272727272727,
+"problems": [
+"terdengar 'Kretab rangkat pukul enam 40-55 dari stasiyun gambir.'"
+]
+}
+]
+},
+{
+"i": 5,
+"text": "Harga tiketnya Rp185.000 untuk satu orang.",
+"v": [
+{
+"cer": 0.11666666666666667,
+"problems": []
+},
+{
+"cer": 0.016666666666666666,
+"problems": []
+}
+]
+},
+{
+"i": 6,
+"text": "Dia berlari secepat mungkin menuju jembatan.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.02631578947368421,
+"problems": []
+}
+]
+},
+{
+"i": 7,
+"text": "Jangan tinggalkan aku sendirian di sini!",
+"v": [
+{
+"cer": 0.058823529411764705,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 8,
+"text": "Raja tua itu memandang putrinya lama sekali.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 9,
+"text": "Kalau hujan turun, sawah kami bisa selamat.",
+"v": [
+{
+"cer": 0.05714285714285714,
+"problems": []
+},
+{
+"cer": 0.05714285714285714,
+"problems": []
+}
+]
+},
+{
+"i": 10,
+"text": "Sudah tiga minggu tidak ada kabar darinya.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 11,
+"text": "Tolong ambilkan kacamata Kakek di atas meja.",
+"v": [
+{
+"cer": 0.02702702702702703,
+"problems": []
+},
+{
+"cer": 0.02702702702702703,
+"problems": []
+}
+]
+},
+{
+"i": 12,
+"text": "Anak-anak bersorak ketika layang-layang itu naik.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 13,
+"text": "Bagaimana mungkin kamu bisa lupa?",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 14,
+"text": "Lampu di lantai 3 tiba-tiba padam.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 15,
+"text": "Ia membuka peti kayu itu perlahan-lahan.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 16,
+"text": "Ternyata isinya hanya setumpuk surat lama.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 17,
+"text": "Kita harus pulang sebelum matahari terbenam.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 18,
+"text": "Wah, masakanmu enak sekali hari ini!",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.06896551724137931,
+"problems": []
+}
+]
+},
+{
+"i": 19,
+"text": "Maaf, saya tidak bisa memenuhi permintaan itu.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.05263157894736842,
+"problems": []
+}
+]
+},
+{
+"i": 20,
+"text": "Perahu kecil itu terombang-ambing di tengah laut.",
+"v": [
+{
+"cer": 0.04878048780487805,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 21,
+"text": "Berapa lama lagi kita harus menunggu?",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 22,
+"text": "Pada tanggal 5/10/2026, sekolah kami merayakan ulang tahun.",
+"v": [
+{
+"cer": 0.1267605633802817,
+"problems": []
+},
+{
+"cer": 0.056338028169014086,
+"problems": []
+}
+]
+},
+{
+"i": 23,
+"text": "Sekitar 40% warga sudah mengungsi ke balai desa.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.05660377358490566,
+"problems": []
+}
+]
+},
+{
+"i": 24,
+"text": "Nenek selalu bercerita sebelum kami tidur.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.027777777777777776,
+"problems": []
+}
+]
+},
+{
+"i": 25,
+"text": "Aku janji akan kembali membawa obat untukmu.",
+"v": [
+{
+"cer": 0.02702702702702703,
+"problems": []
+},
+{
+"cer": 0.02702702702702703,
+"problems": []
+}
+]
+},
+{
+"i": 26,
+"text": "Suara langkah kaki terdengar dari lorong gelap.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 27,
+"text": "Pak Guru tersenyum, lalu menutup bukunya.",
+"v": [
+{
+"cer": 0.11764705882352941,
+"problems": []
+},
+{
+"cer": 0.029411764705882353,
+"problems": []
+}
+]
+},
+{
+"i": 28,
+"text": "Jarak ke puncak masih sekitar 2,5 km lagi.",
+"v": [
+{
+"cer": 0.02040816326530612,
+"problems": []
+},
+{
+"cer": 0.02040816326530612,
+"problems": []
+}
+]
+},
+{
+"i": 29,
+"text": "Kamu benar-benar tidak mengerti, ya?",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 30,
+"text": "Di pasar, pedagang sayur mulai menggelar dagangan.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 31,
+"text": "Si Kancil berpikir keras mencari jalan keluar.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 32,
+"text": "\"Hei, Buaya!\" teriaknya dari tepi sungai.",
+"v": [
+{
+"cer": 0.03225806451612903,
+"problems": []
+},
+{
+"cer": 0.03225806451612903,
+"problems": []
+}
+]
+},
+{
+"i": 33,
+"text": "Sejak saat itu, mereka bersahabat.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 34,
+"text": "Angin malam berembus membawa bau tanah basah.",
+"v": [
+{
+"cer": 0.05263157894736842,
+"problems": []
+},
+{
+"cer": 0.05263157894736842,
+"problems": []
+}
+]
+},
+{
+"i": 35,
+"text": "Dokter bilang lukanya akan sembuh dalam seminggu.",
+"v": [
+{
+"cer": 0.09523809523809523,
+"problems": []
+},
+{
+"cer": 0.09523809523809523,
+"problems": []
+}
+]
+},
+{
+"i": 36,
+"text": "Cepat padamkan apinya sebelum merambat ke atap!",
+"v": [
+{
+"cer": 0.05,
+"problems": []
+},
+{
+"cer": 0.05,
+"problems": []
+}
+]
+},
+{
+"i": 37,
+"text": "Tak seorang pun berani mendekati rumah kosong itu.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.047619047619047616,
+"problems": []
+}
+]
+},
+{
+"i": 38,
+"text": "Selamat ulang tahun, Sayang.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 39,
+"text": "Ayah bekerja di bengkel dekat pelabuhan.",
+"v": [
+{
+"cer": 0.11764705882352941,
+"problems": []
+},
+{
+"cer": 0.058823529411764705,
+"problems": []
+}
+]
+},
+{
+"i": 40,
+"text": "Burung-burung berkicau menyambut pagi.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.12121212121212122,
+"problems": []
+}
+]
+},
+{
+"i": 41,
+"text": "Mengapa langit berwarna jingga saat senja?",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.027777777777777776,
+"problems": []
+}
+]
+},
+{
+"i": 42,
+"text": "Akhirnya, sang penjelajah menemukan gua yang dicarinya.",
+"v": [
+{
+"cer": 0.02127659574468085,
+"problems": []
+},
+{
+"cer": 0.0425531914893617,
+"problems": []
+}
+]
+},
+{
+"i": 43,
+"text": "Uang tabunganku sudah cukup untuk membeli sepeda.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 44,
+"text": "Perlahan, air mata mengalir di pipinya.",
+"v": [
+{
+"cer": 0.03125,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 45,
+"text": "Kapal itu akan bersandar besok siang.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 46,
+"text": "Ya ampun, kucingnya naik ke lemari lagi!",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 47,
+"text": "Kami makan bersama di bawah pohon mangga.",
+"v": [
+{
+"cer": 0.11764705882352941,
+"problems": []
+},
+{
+"cer": 0.029411764705882353,
+"problems": []
+}
+]
+},
+{
+"i": 48,
+"text": "Tidak apa-apa, nanti kita coba lagi.",
+"v": [
+{
+"cer": 0.0,
+"problems": []
+},
+{
+"cer": 0.0,
+"problems": []
+}
+]
+},
+{
+"i": 49,
+"text": "Demikianlah kisah tentang lentera dari tepi hutan.",
+"v": [
+{
+"cer": 0.023255813953488372,
+"problems": []
+},
+{
+"cer": 0.046511627906976744,
+"problems": []
+}
+]
+}
+]

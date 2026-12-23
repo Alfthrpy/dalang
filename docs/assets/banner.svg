@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" role="img" aria-label="dalang: LLM menyutradarai, CPU yang bersuara">
+<rect width="960" height="260" rx="18" fill="#1d1512"/>
+<circle cx="770" cy="130" r="92" fill="#e9a23b"/><circle cx="770" cy="130" r="118" fill="none" stroke="#e9a23b" stroke-opacity=".3" stroke-width="2"/>
+<g stroke="#1d1512" stroke-width="10" stroke-linecap="round"><path d="M706 118v24M728 100v60M750 82v96M772 104v52M794 74v112M816 100v60M838 120v20"/></g>
+<text x="64" y="132" font-family="Georgia,serif" font-size="88" font-weight="700" fill="#f7ead6">dalang</text>
+<text x="68" y="180" font-family="system-ui,sans-serif" font-size="25" fill="#d9c3a5">LLM menyutradarai. CPU yang bersuara.</text>
+</svg>
